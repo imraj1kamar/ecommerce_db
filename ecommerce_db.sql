@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Oct 19, 2025 at 10:49 PM
+-- Generation Time: Oct 21, 2025 at 01:05 PM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.0.30
 
@@ -141,7 +141,7 @@ CREATE TABLE `categories` (
 --
 
 INSERT INTO `categories` (`id`, `name`, `created_at`, `description`, `is_active`) VALUES
-(0, 'Electronics', '2025-10-19 09:26:01', 'Electronics Categories \n', 1),
+(1, 'Electronics', '2025-10-19 09:26:01', 'Electronics Categories \n', 1),
 (7, 'Foot ball', '2025-09-22 16:52:50', 'as', 1);
 
 -- --------------------------------------------------------
@@ -306,8 +306,7 @@ CREATE TABLE `otps` (
 --
 
 INSERT INTO `otps` (`id`, `user_id`, `email_mobile`, `contact_value`, `otp_code`, `is_verified`, `expires_at`, `created_at`) VALUES
-(0, NULL, 'email', 'imraj1kamar@gmail.com', '026334', 0, '2025-10-11 13:09:14', '2025-10-11 12:59:14'),
-(1, NULL, 'email', 'imraj1kamar@gmail.com', '738251', 0, '2025-09-25 05:43:56', '2025-09-25 05:33:56');
+(1, NULL, 'email', 'imraj1kamar@gmail.com', '505396', 1, '2025-10-21 08:55:47', '2025-10-21 08:45:47');
 
 -- --------------------------------------------------------
 
@@ -358,11 +357,7 @@ CREATE TABLE `products` (
 --
 
 INSERT INTO `products` (`id`, `category_id`, `seller_id`, `subcategory_id`, `name`, `description`, `price`, `discount_price`, `stock`, `brand`, `warranty`, `manufacture_date`, `expiry_date`, `return_policy`, `specifications`, `is_featured`, `is_active`, `status`, `created_at`, `updated_at`) VALUES
-(11, NULL, 3, 2, 'Product Name', 'qwe', 98.00, 890.00, 890, 'Brand', 'qwe', '2025-10-01', '2025-10-31', 'qwe', 'qwe', 1, 1, NULL, '2025-10-18 17:33:05', '2025-10-19 09:28:30'),
-(12, NULL, 3, 1, 'Foot ball', 'fgh', 345.00, 345.00, 345, 'Brand', 'qwe', '2025-10-01', '2025-10-31', 'fgh', 'fgh', 0, 1, NULL, '2025-10-18 17:41:08', '2025-10-18 17:47:52'),
-(13, NULL, 3, 1, 'Foot Bal', 'm', 345345.00, 345345.00, 345345, 'q', 'qwe', '2025-10-01', '2025-10-31', 'gm', 'm', 0, 1, NULL, '2025-10-18 17:49:05', '2025-10-18 19:18:38'),
-(14, NULL, 2, 1, 'Wireless Bluetooth Headphones', 'Over-ear headphones with noise cancellation and long battery life.', 199.00, 149.00, 120, '', '1 Year', '2025-10-01', '2025-10-30', '1 Year Manufacturer Warranty', 'Bluetooth 5.0, 20hr battery, Type-C fast charging', 1, 0, NULL, '2025-10-18 20:00:33', '2025-10-18 20:00:49'),
-(15, NULL, 2, 1, 'Smart TV', 'Smartwatch with heart rate monitor and GPS tracking.', 799.00, 699.00, 7997, 'Samsung', '2 Years', NULL, NULL, 'Retina display, 50m water resistant, Bluetooth 5.3', 'Retina display, 50m water resistant, Bluetooth 5.3', 1, 1, NULL, '2025-10-19 10:32:10', '2025-10-19 10:32:10');
+(16, NULL, 2, 1, 'Wireless Bluetooth Headphones', 'Experience premium sound quality with the UltraSoft 5000 Bluetooth Headphones. Designed for comfort and performance, these wireless headphones deliver crystal-clear audio, deep bass, and up to 40 hours of playtime on a single charge. Perfect for music lovers, gamers, and professionals who value immersive audio and noise isolation.', 123.00, 122.00, 123, 'Brand', '1 Year', '2025-10-01', '2025-11-07', 'Return Window: 30 days from delivery date\r\n\r\nCondition: Item must be unused and in original packaging\r\n\r\nRefund Method: Full refund to the original payment method within 7–10 business days after inspection\r\n\r\nNon-returnable items: Gift cards, software downloads, and personalized items\r\n\r\nExchange Option: Available for defective or damaged items only', 'Feature	Details\r\nModel	UltraSoft 5000\r\nConnectivity	Bluetooth 5.3\r\nBattery Life	Up to 40 hours\r\nCharging Time	Approx. 2 hours\r\nCharging Port	USB-C\r\nWeight	280 g\r\nColor Options	Black, Silver, Blue\r\nCompatibility	iOS, Android, Windows, macOS\r\nNoise Cancellation	Active Noise Cancellation (ANC)\r\nWarranty	1 Year Limited Warranty', 1, 1, NULL, '2025-10-20 08:42:06', '2025-10-20 08:42:06');
 
 -- --------------------------------------------------------
 
@@ -383,19 +378,10 @@ CREATE TABLE `product_attributes` (
 --
 
 INSERT INTO `product_attributes` (`id`, `product_id`, `name`, `value`, `attribute_id`) VALUES
-(0, 11, NULL, 'FootBall', 1),
-(0, 15, NULL, 'asdasd', 1),
-(0, 15, NULL, 'kali', 1),
-(0, 15, NULL, '123', 2),
-(0, 15, NULL, '123', 2),
-(0, 15, NULL, '123', 2),
-(0, 15, NULL, '123', 2),
-(0, 15, NULL, '123123', 3),
-(0, 15, NULL, '123', 3),
-(0, 15, NULL, '123', 3),
-(0, 15, NULL, '123', 4),
-(0, 15, NULL, '123', 4),
-(0, 15, NULL, '123', 4);
+(26, 16, NULL, 'Ultrasoft', 1),
+(27, 16, NULL, 'Bluetoot', 2),
+(28, 16, NULL, '123', 3),
+(29, 16, NULL, '132', 4);
 
 -- --------------------------------------------------------
 
@@ -454,7 +440,7 @@ CREATE TABLE `sellers` (
 INSERT INTO `sellers` (`id`, `user_id`, `username`, `email`, `password_hash`, `store_name`, `store_logo`, `description`, `owner_name`, `address`, `is_approved`, `created_at`, `updated_at`, `is_active`) VALUES
 (2, NULL, 'Anand1kamar', 'anand@gmail.com', 'scrypt:32768:8:1$zeDnoUGhWrcgowyW$5443eb781506d0599430e2c94ab6792334bb26e5f307ca956ed6961a12b9b84fc69935cd5336eb20f1b6735fa40ecf7bf1a50542254b0b3472884a82365e4980', 'Brother sports', 'IMG-20250629-WA0002.jpg', 'Shop for Sports wear ', 'Anand kamar', 'Trilanga Shahpura gulmohar', 1, '2025-09-20 07:00:43', '2025-09-21 09:31:48', 0),
 (3, NULL, 'imraj1kamar', 'imraj1kamar@gmail.com', 'scrypt:32768:8:1$ZHBXvqNjl6jj1vXG$7d619e27ea47b558e38299720e2029df167ba4e4dd4a9d0aa39ae13a7e2168aea7486cd08cf9be0314bc5379bd556a747bc849774ac78e77acb2ff1f3b09865f', 'Store', NULL, 'asdasd', 'imraj kamar', 'e1/132 arera colony ', 1, '2025-09-21 09:21:17', '2025-09-21 09:21:17', 0),
-(0, NULL, 'kamar', 'kamar@gmail.com', 'scrypt:32768:8:1$XkdhbBwT6ZLgLbvw$e64c332ffb9aa1e0975da91674dce74154e374242baf0c3d715974951e9bc2a64b07e719137dc3bc878b603d0422a68e8eb5002d8f8fb847f4704b8f1849a50b', 'anand store', NULL, 'discription', 'imraj kamar', 'arera colony', 1, '2025-10-11 13:12:14', '2025-10-11 13:12:14', 1);
+(4, NULL, 'kamar', 'kamar@gmail.com', 'scrypt:32768:8:1$XkdhbBwT6ZLgLbvw$e64c332ffb9aa1e0975da91674dce74154e374242baf0c3d715974951e9bc2a64b07e719137dc3bc878b603d0422a68e8eb5002d8f8fb847f4704b8f1849a50b', 'anand store', NULL, 'discription', 'imraj kamar', 'arera colony', 1, '2025-10-11 13:12:14', '2025-10-11 13:12:14', 1);
 
 -- --------------------------------------------------------
 
@@ -525,6 +511,13 @@ CREATE TABLE `users` (
   `created_at` datetime NOT NULL,
   `updated_at` datetime NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `users`
+--
+
+INSERT INTO `users` (`id`, `full_name`, `email`, `mobile`, `email_verified`, `mobile_verified`, `password_hash`, `gender`, `date_of_birth`, `profile_picture`, `address_line1`, `address_line2`, `city`, `state`, `postal_code`, `country`, `created_at`, `updated_at`) VALUES
+(1, 'imraj1kamar@gmail.com', 'imraj1kamar@gmail.com', '9907454657', 1, 0, 'scrypt:32768:8:1$6EeDKdVQTSLyD9bf$8d28065202d55a8fb6ead2a239e17d35357002bedcc776b770ca103bd98b7040df3e74859090197053149c47e3f15adf785309e0595a0eeccc7bfcf94c6ce49b', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, '2025-10-21 08:46:23', '2025-10-21 08:46:23');
 
 -- --------------------------------------------------------
 
@@ -705,9 +698,63 @@ ALTER TABLE `products`
   ADD KEY `subcategory_id` (`subcategory_id`);
 
 --
+-- Indexes for table `product_attributes`
+--
+ALTER TABLE `product_attributes`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indexes for table `product_images`
+--
+ALTER TABLE `product_images`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indexes for table `reviews`
+--
+ALTER TABLE `reviews`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indexes for table `sellers`
+--
+ALTER TABLE `sellers`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indexes for table `shipping_addresses`
+--
+ALTER TABLE `shipping_addresses`
+  ADD PRIMARY KEY (`id`);
+
+--
 -- Indexes for table `subcategories`
 --
 ALTER TABLE `subcategories`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indexes for table `users`
+--
+ALTER TABLE `users`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indexes for table `user_sessions`
+--
+ALTER TABLE `user_sessions`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indexes for table `wishlists`
+--
+ALTER TABLE `wishlists`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indexes for table `wishlist_items`
+--
+ALTER TABLE `wishlist_items`
   ADD PRIMARY KEY (`id`);
 
 --
@@ -739,22 +786,130 @@ ALTER TABLE `backends`
   MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT;
 
 --
+-- AUTO_INCREMENT for table `cart`
+--
+ALTER TABLE `cart`
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT;
+
+--
+-- AUTO_INCREMENT for table `cart_items`
+--
+ALTER TABLE `cart_items`
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT;
+
+--
+-- AUTO_INCREMENT for table `categories`
+--
+ALTER TABLE `categories`
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=8;
+
+--
+-- AUTO_INCREMENT for table `coupons`
+--
+ALTER TABLE `coupons`
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT;
+
+--
 -- AUTO_INCREMENT for table `modals`
 --
 ALTER TABLE `modals`
   MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT;
 
 --
+-- AUTO_INCREMENT for table `orders`
+--
+ALTER TABLE `orders`
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT;
+
+--
+-- AUTO_INCREMENT for table `order_items`
+--
+ALTER TABLE `order_items`
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT;
+
+--
+-- AUTO_INCREMENT for table `order_tracking`
+--
+ALTER TABLE `order_tracking`
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT;
+
+--
+-- AUTO_INCREMENT for table `otps`
+--
+ALTER TABLE `otps`
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
+
+--
+-- AUTO_INCREMENT for table `payments`
+--
+ALTER TABLE `payments`
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT;
+
+--
 -- AUTO_INCREMENT for table `products`
 --
 ALTER TABLE `products`
-  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=16;
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=17;
+
+--
+-- AUTO_INCREMENT for table `product_attributes`
+--
+ALTER TABLE `product_attributes`
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=30;
+
+--
+-- AUTO_INCREMENT for table `product_images`
+--
+ALTER TABLE `product_images`
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT;
+
+--
+-- AUTO_INCREMENT for table `reviews`
+--
+ALTER TABLE `reviews`
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT;
+
+--
+-- AUTO_INCREMENT for table `sellers`
+--
+ALTER TABLE `sellers`
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=6;
+
+--
+-- AUTO_INCREMENT for table `shipping_addresses`
+--
+ALTER TABLE `shipping_addresses`
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT;
 
 --
 -- AUTO_INCREMENT for table `subcategories`
 --
 ALTER TABLE `subcategories`
   MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
+
+--
+-- AUTO_INCREMENT for table `users`
+--
+ALTER TABLE `users`
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
+
+--
+-- AUTO_INCREMENT for table `user_sessions`
+--
+ALTER TABLE `user_sessions`
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT;
+
+--
+-- AUTO_INCREMENT for table `wishlists`
+--
+ALTER TABLE `wishlists`
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT;
+
+--
+-- AUTO_INCREMENT for table `wishlist_items`
+--
+ALTER TABLE `wishlist_items`
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
